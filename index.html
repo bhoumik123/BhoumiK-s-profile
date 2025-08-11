@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Name — Portfolio</title>
+  <meta name="description" content="Personal site of Your Name — About, Publications, Projects, and Contact/Appointment." />
+  <style>
+    :root{
+      --bg:#0b0c10; --card:#11131a; --text:#eaf0f2; --muted:#9ba7ad; --accent:#5dd3ff; --accent-2:#7cffb2;
+      --ring: 0 0 0 .15rem rgba(93,211,255,.35);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font:16px/1.6 system-ui,Segoe UI,Roboto,Inter,Arial;background:var(--bg);color:var(--text)}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:1050px;margin:0 auto;padding:24px}
+    header{position:sticky;top:0;backdrop-filter:saturate(180%) blur(8px);background:rgba(11,12,16,.6);border-bottom:1px solid #1b1f2a;z-index:10}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.3px}
+    .brand .dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--accent)}
+    .nav ul{display:flex;gap:16px;list-style:none;margin:0;padding:0}
+    .nav a{display:inline-block;padding:10px 12px;border-radius:8px}
+    .nav a:hover{background:#141827}
+    .hero{padding:72px 0 24px;display:grid;grid-template-columns:1.3fr .7fr;gap:28px;align-items:center}
+    .hero .card{background:var(--card);border:1px solid #1b1f2a;border-radius:18px;padding:28px}
+    .title{font-size:38px;line-height:1.15;margin:0 0 8px}
+    .subtitle{color:var(--muted);margin:0 0 18px}
+    .badges{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 2px}
+    .badge{border:1px solid #2a3245;background:#121523;border-radius:999px;padding:6px 12px;font-size:13px;color:#c9d6dd}
+    .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 16px;border-radius:10px;border:1px solid #2a3245;background:#141a24;color:#eaf0f2;font-weight:600;cursor:pointer}
+    .btn:hover{box-shadow:var(--ring)}
+    .btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#001014;border-color:transparent}
+    section{padding:32px 0}
+    h2{font-size:28px;margin:0 0 8px}
+    .section-desc{color:var(--muted);margin:0 0 18px}
+    .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+    .col-6{grid-column:span 6}
+    .col-4{grid-column:span 4}
+    .col-12{grid-column:span 12}
+    .card{background:var(--card);border:1px solid #1b1f2a;border-radius:16px;padding:18px}
+    .card h3{margin:0 0 6px;font-size:18px}
+    .meta{color:var(--muted);font-size:14px;margin-bottom:10px}
+    .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+    .tag{font-size:12px;padding:5px 9px;border:1px solid #2a3245;border-radius:999px;color:#c9d6dd}
+    .list{display:flex;flex-direction:column;gap:12px}
+    .pub{padding:14px;border-radius:12px;border:1px solid #1b1f2a;background:#0f1320}
+    .pub .links{display:flex;gap:14px;margin-top:8px}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    form{display:grid;gap:12px}
+    input, textarea{width:100%;padding:12px 14px;border-radius:10px;border:1px solid #263049;background:#0d1320;color:#eaf0f2}
+    input:focus, textarea:focus{outline:none;box-shadow:var(--ring);border-color:#2f3b55}
+    textarea{min-height:120px;resize:vertical}
+    .footer{padding:28px 0;color:#8fa3ad;border-top:1px solid #1b1f2a;margin-top:28px}
+    .small{font-size:13px;color:#9ba7ad}
+    @media (max-width: 900px){
+      .hero{grid-template-columns:1fr}
+      .col-6{grid-column:span 12}
+      .col-4{grid-column:span 12}
+      .two-col{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand"><span class="dot"></span> <span>Your Name</span></div>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact / Appointment</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="card">
+        <h1 class="title">Hi, I’m <span style="color:var(--accent)">Your Name</span>.</h1>
+        <p class="subtitle">AI student & researcher — building ontology-aware, audience-adaptive explanations and practical ML tools.</p>
+        <div class="badges">
+          <span class="badge">AI & Data Science</span>
+          <span class="badge">Explainable AI</span>
+          <span class="badge">Ontology + DL</span>
+          <span class="badge">Python • PyTorch</span>
+        </div>
+        <div class="cta">
+          <a class="btn primary" href="#contact">Book a meeting</a>
+          <a class="btn" href="#projects">See projects</a>
+          <a class="btn" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0;">Quick Profile</h3>
+        <div class="small">
+          <p><strong>Based in:</strong> City, Country</p>
+          <p><strong>Email:</strong> you@example.com</p>
+          <p><strong>Currently:</strong> B.Tech in AI, Thesis on adaptive explanations with readability scoring.</p>
+          <p><strong>Looking for:</strong> Research internships • Collaborations • Grad programs (Fall ’26).</p>
+        </div>
+      </div>
+    </section>
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>About</h2>
+      <p class="section-desc">A short bio about who you are, what you care about, and what you’re working on.</p>
+      <div class="grid">
+        <div class="col-6 card">
+          <h3>Bio</h3>
+          <p>
+            I’m a 21-year-old AI student focused on explainability, especially
+            generating audience-aware explanations guided by ontologies and readability metrics.
+            I enjoy building simple tools that make ML outputs clearer for real users.
+          </p>
+        </div>
+        <div class="col-6 card">
+          <h3>Skills</h3>
+          <div class="tags">
+            <span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">scikit-learn</span>
+            <span class="tag">NLP</span><span class="tag">Ontology (OWL/DL)</span><span class="tag">Prompt Engineering</span>
+            <span class="tag">Pandas</span><span class="tag">Matplotlib</span><span class="tag">Git/GitHub</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- PUBLICATIONS -->
+    <section id="publications">
+      <h2>Publications</h2>
+      <p class="section-desc">Preprints, workshop papers, or write-ups. Add anything public (even blog posts or technical notes).</p>
+      <div class="list">
+        <div class="pub">
+          <h3>Title of Paper or Preprint</h3>
+          <div class="meta">Your Name; Co-author Name — 2025</div>
+          <p>
+            One-line summary of the contribution. What problem do you solve and how?
+            Include dataset, method, or key result.
+          </p>
+          <div class="links small">
+            <a href="#" target="_blank" rel="noopener">PDF</a>
+            <a href="#" target="_blank" rel="noopener">Code</a>
+            <a href="#" target="_blank" rel="noopener">Citation</a>
+          </div>
+        </div>
+        <div class="pub">
+          <h3>Readable Explanations via Zipf-Aware Scoring (Tech Report)</h3>
+          <div class="meta">Your Name — 2025</div>
+          <p>Unified readability model (structural + lexical + conceptual) for evaluating LLM explanations across audience levels.</p>
+          <div class="links small">
+            <a href="#" target="_blank" rel="noopener">PDF</a>
+            <a href="#" target="_blank" rel="noopener">Code</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <p class="section-desc">A few things I’ve built or contributed to.</p>
+      <div class="grid">
+        <div class="col-4 card">
+          <h3>Castle War (Pygame)</h3>
+          <div class="meta">Game • Python</div>
+          <p>Arcade-style strategy game with clean OOP design and polished gameplay loops.</p>
+          <div class="tags"><span class="tag">Pygame</span><span class="tag">OOP</span><span class="tag">Level Design</span></div>
+          <p class="small"><a href="#" target="_blank" rel="noopener">GitHub</a> · <a href="#" target="_blank" rel="noopener">Demo</a></p>
+        </div>
+        <div class="col-4 card">
+          <h3>Readability Scorer</h3>
+          <div class="meta">NLP • Evaluation</div>
+          <p>FRE/FKGL/Fog + Zipf-aware lexical + conceptual band thresholds → unified score + label.</p>
+          <div class="tags"><span class="tag">NLP</span><span class="tag">Python</span><span class="tag">Visualization</span></div>
+          <p class="small"><a href="#" target="_blank" rel="noopener">GitHub</a></p>
+        </div>
+        <div class="col-4 card">
+          <h3>Ontology-Aided Explanations</h3>
+          <div class="meta">XAI • Ontology</div>
+          <p>Inject DL justifications into prompts to improve factuality and audience fit for explanations.</p>
+          <div class="tags"><span class="tag">OWL/DL</span><span class="tag">Prompting</span><span class="tag">LLMs</span></div>
+          <p class="small"><a href="#" target="_blank" rel="noopener">GitHub</a> · <a href="#" target="_blank" rel="noopener">Notes</a></p>
+        </div>
+      </div>
+    </section>
+    <!-- CONTACT / APPOINTMENT -->
+    <section id="contact">
+      <h2>Contact / Appointment</h2>
+      <p class="section-desc">Ping me for collaborations, internships, or a quick chat.</p>
+      <div class="two-col">
+        <div class="card">
+          <h3>Send a message</h3>
+          <form action="https://formspree.io/f/YOUR_FORMSPREE_ENDPOINT" method="POST">
+            <input type="text" name="name" placeholder="Your name" required />
+            <input type="email" name="email" placeholder="Your email" required />
+            <input type="text" name="subject" placeholder="Subject" />
+            <textarea name="message" placeholder="Your message" required></textarea>
+            <button class="btn primary" type="submit">Send</button>
+            <div class="small">No backend needed. Alternatively, swap to Netlify Forms (add netlify attribute to the form) or FormSubmit.</div>
+          </form>
+        </div>
+        <div class="card">
+          <h3>Book a time</h3>
+          <p class="small">Option 1: Use Calendly (free 1 event type) — embed below.  
+          Option 2: Link a Google Form for preferred times.</p>
+          <div class="card" style="padding:0;border-radius:12px;overflow:hidden">
+            <div class="calendly-inline-widget" data-url="https://calendly.com/YOUR_HANDLE/15min" style="min-width:280px;height:520px"></div>
+          </div>
+          <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
+          <p class="small" style="margin-top:10px">
+            Prefer a form? <a href="#" target="_blank" rel="noopener">Fill this Google Form</a>.
+          </p>
+        </div>
+      </div>
+      <p class="small" style="margin-top:14px">
+        Or email me directly: <a href="mailto:you@example.com">you@example.com</a>
+      </p>
+    </section>
+    <div class="footer">
+      <div class="small">© <span id="y"></span> Your Name · Built with vanilla HTML/CSS · Hosted free on GitHub Pages/Netlify.</div>
+    </div>
+  </main>
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
